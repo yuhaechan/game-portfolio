@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T12:35:53.717Z",
+  "updatedAt": "2026-11-27T11:53:50.036Z",
   "games": [
     {
       "appId": 578080,
@@ -127,7 +127,7 @@
     {
       "appId": 3321460,
       "name": "Crimson Desert Enhanced",
-      "playtimeMinutes": 5705,
+      "playtimeMinutes": 6941,
       "iconHash": "f260267377759a5fea6b651817c9a413c6b562b0",
       "genres": [
         "액션",
@@ -203,7 +203,7 @@
     {
       "appId": 3609080,
       "name": "StarSavior",
-      "playtimeMinutes": 4214,
+      "playtimeMinutes": 4235,
       "iconHash": "cd9165a2a25e274827b58a5d56313809213668dd",
       "genres": [
         "RPG",

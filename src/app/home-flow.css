@@ -1,0 +1,299 @@
+/* Approved open gallery, now read vertically from introduction to work, experience and contact. */
+.header-role {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  font-size:14px;
+  line-height:1.5;
+}
+.home-flow .home-layout {
+  max-width:1120px;
+  margin-inline:auto;
+  padding:var(--space-xl) var(--space-xl) var(--space-2xl);
+  grid-template-columns:minmax(0,1fr);
+  gap:var(--space-2xl);
+}
+.home-flow .home-collections {
+  max-width:none;
+  padding:0;
+  gap:var(--space-optical-48);
+}
+.home-intro { padding:var(--space-lg) 0 var(--space-xs); }
+.home-intro h1 {
+  margin:0;
+  font-size:clamp(28px,3.2vw,40px);
+  font-weight:650;
+  line-height:1.35;
+  letter-spacing:-.025em;
+  overflow-wrap:break-word;
+}
+.home-introduction {
+  margin:var(--space-md) 0 0;
+  font-size:16px;
+  line-height:1.7;
+  color:var(--color-muted);
+}
+.home-work-areas {
+  display:flex;
+  flex-wrap:wrap;
+  gap:var(--space-lg);
+  margin:var(--space-md) 0 0;
+  padding:0;
+  list-style:none;
+  font-size:14px;
+  line-height:1.5;
+  color:var(--color-muted);
+}
+.home-flow .play-history {
+  grid-column:1;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:var(--color-paper-3);
+}
+.home-flow .play-history > * { max-width:none; margin-inline:0; }
+.home-flow .steam-history-header {
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:var(--space-md);
+  margin-bottom:var(--space-lg);
+}
+.home-flow .steam-history-header .collection-heading { font-size:24px; }
+.home-flow .steam-library-toggle {
+  min-height:44px;
+  padding:var(--space-xs) var(--space-md);
+  border:1px solid var(--color-rule-strong);
+  border-radius:8px;
+  background:transparent;
+  color:var(--color-ink);
+  font-size:14px;
+  line-height:1.5;
+}
+.home-flow .steam-library-toggle:hover { background:var(--color-paper-2); }
+.home-flow .steam-library-toggle { display:inline-flex; align-items:center; justify-content:center; gap:var(--space-sm); }
+.home-flow .steam-library-toggle svg { width:20px; height:20px; }
+.home-flow { container-type:inline-size; }
+.steam-experience { position:relative; min-height:100svh; --steam-dock-y:160px; --steam-content-top:272px; }
+.home-flow .play-history > .steam-experience { width:100cqw; margin-inline:calc((100% - 100cqw) / 2); }
+.steam-experience-stage {
+  position:relative;
+  min-height:100svh;
+  padding:var(--steam-content-top) clamp(24px,4vw,64px) 128px;
+  isolation:isolate;
+  overflow:clip;
+  background:var(--color-paper-3);
+}
+.steam-flight { position:absolute; inset:0; pointer-events:none; }
+.steam-flight-icon {
+  position:absolute;
+  width:clamp(44px,5vw,64px);
+  aspect-ratio:1;
+  transform:translate(-50%,-50%);
+  opacity:.18;
+}
+.steam-flight-icon img { display:block; width:100%; height:100%; object-fit:cover; border-radius:12px; }
+.steam-flight-pass { display:none; left:50%; top:50%; width:clamp(36px,4vw,48px); opacity:0; }
+.steam-experience[data-animated="true"] .steam-flight-pass { display:block; }
+.steam-experience-stage::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:radial-gradient(ellipse 42% 44% at center,var(--color-paper-3) 30%,transparent 100%);
+}
+.steam-experience-stage::before {
+  content:"";
+  position:absolute;
+  inset:auto 0 0;
+  height:180px;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(to bottom,transparent,var(--color-paper-3) 45%);
+}
+.steam-experience-center {
+  position:absolute;
+  top:50svh;
+  left:50%;
+  width:calc(100% - 32px);
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  text-align:center;
+  pointer-events:none;
+  transform:translate(-50%,-50%) translateY(var(--steam-header-offset,calc(-50svh + var(--steam-dock-y)))) scale(var(--steam-header-scale,.8));
+  transform-origin:center;
+}
+.steam-experience-center h2 { margin:0 0 var(--space-sm); color:var(--color-muted); font-size:16px; font-weight:500; line-height:1.5; }
+.steam-experience:not([data-animated="true"]) .steam-experience-center { top:var(--steam-dock-y); transform:translate(-50%,-50%) scale(.8); }
+.steam-experience-hours { display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:var(--space-sm); margin:var(--space-xs) 0 var(--space-md); }
+.steam-experience-hours strong { font-size:clamp(52px,7.5vw,96px); line-height:1.15; font-weight:650; letter-spacing:-.035em; font-variant-numeric:tabular-nums; }
+.steam-experience-hours > span { font-size:18px; line-height:1.5; }
+.steam-experience-footer { position:absolute; z-index:2; inset:auto clamp(24px,4vw,64px) var(--space-lg); display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-start; gap:var(--space-sm) var(--space-md); }
+.steam-experience-source { display:flex; align-items:center; flex-wrap:wrap; gap:var(--space-sm); margin:0; font-size:12px; line-height:1.6; color:var(--color-muted); }
+.steam-experience-source > span { white-space:nowrap; }
+.home-flow .steam-experience-footer .steam-library-toggle { padding:var(--space-xs) 0; border:0; background:transparent; font-size:13px; }
+.steam-experience-footer .steam-library-toggle::before { content:"/"; margin-right:var(--space-sm); color:var(--color-muted); }
+.home-flow .steam-experience-footer .steam-library-toggle:hover { text-decoration:underline; text-underline-offset:4px; }
+.home-flow .steam-library[hidden] { display:none; }
+.steam-experience-library {
+  position:relative;
+  z-index:2;
+  max-width:1600px;
+  margin-inline:auto;
+  opacity:var(--steam-list-opacity,1);
+  transform:translateY(var(--steam-list-offset,0px));
+}
+.home-flow .steam-experience-library .steam-library { padding:0; }
+.steam-experience-library .steam-library-header h3 { font-size:16px; }
+.home-flow .steam-experience-library .steam-games a { font-size:14px; }
+.home-flow .steam-experience-library .steam-games li { padding-block:var(--space-sm); }
+.steam-experience-layout { display:grid; grid-template-columns:minmax(240px,.85fr) minmax(0,1.7fr); gap:32px; align-items:start; }
+.steam-game-content { position:relative; min-width:0; transform:translate3d(var(--steam-game-shift,0px),var(--steam-game-shift-y,0px),0); }
+.steam-genre-experience { min-width:0; padding-top:var(--space-xs); }
+.steam-genre-words { display:grid; gap:var(--space-sm); max-width:400px; padding:0; margin:0; list-style:none; }
+.steam-genre-word { display:flex; align-items:center; justify-content:space-between; gap:var(--space-md); font-size:clamp(20px,2vw,28px); font-weight:550; line-height:1.5; }
+.steam-genre-word small { flex-shrink:0; color:var(--color-muted); font-size:12px; font-weight:400; font-variant-numeric:tabular-nums; }
+.steam-experience-statement { margin:var(--space-xl) 0 var(--space-md); font-size:clamp(28px,3vw,40px); line-height:1.35; letter-spacing:-.025em; }
+.steam-experience-statement strong { font-weight:650; }
+.steam-genre-basis { margin:0; color:var(--color-muted); font-size:12px; line-height:1.6; }
+.steam-game-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--space-md); }
+.steam-game-group { min-width:0; padding:var(--space-md); border:1px solid var(--color-rule); border-radius:12px; background:var(--color-paper-3); }
+.steam-game-group-header { display:flex; align-items:center; justify-content:space-between; gap:var(--space-sm); margin-bottom:var(--space-sm); }
+.steam-game-group-header h4 { margin:0; font-size:16px; font-weight:600; line-height:1.5; }
+.steam-game-group-header > span { color:var(--color-muted); font-size:12px; line-height:1.5; }
+.steam-game-group ul { display:grid; gap:var(--space-sm); margin:0; padding:0; list-style:none; }
+.steam-game-group li { display:flex; align-items:center; justify-content:space-between; gap:var(--space-sm); min-width:0; --row-visibility:clamp(0,calc(var(--steam-list-opacity,1) * 1.6 - var(--row,0) * .15),1); opacity:var(--row-visibility); transform:translateY(calc((1 - var(--row-visibility)) * 10px)); }
+.steam-game-group li a { display:flex; align-items:center; gap:var(--space-sm); min-width:0; min-height:40px; font-size:13px; line-height:1.5; }
+.steam-game-group li a > span:last-child { overflow-wrap:anywhere; }
+.steam-game-group li a:hover { text-decoration:underline; text-underline-offset:3px; }
+.steam-game-group li small { flex-shrink:0; font-size:11px; color:var(--color-muted); font-variant-numeric:tabular-nums; }
+.steam-group-more { display:inline-flex; align-items:center; min-height:40px; padding:var(--space-xs) 0; margin-top:var(--space-xs); border:0; background:transparent; color:var(--color-ink); font-size:12px; }
+.steam-group-more:hover { text-decoration:underline; text-underline-offset:3px; }
+.steam-group-bottom { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--space-sm); margin-top:var(--space-md); }
+.steam-group-bottom > p { margin:0; color:var(--color-muted); font-size:12px; line-height:1.6; }
+.steam-group-pagination { display:flex; align-items:center; gap:var(--space-sm); }
+.steam-group-pagination button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:var(--space-xs) var(--space-sm); border:1px solid var(--color-rule); border-radius:8px; background:transparent; color:var(--color-ink); font-size:12px; }
+.steam-group-pagination button:disabled { color:var(--color-muted); cursor:default; }
+.steam-group-pagination > span { min-width:40px; text-align:center; color:var(--color-muted); font-size:12px; font-variant-numeric:tabular-nums; }
+.home-flow .steam-library { padding:var(--space-optical-32); scroll-margin-top:var(--space-lg); }
+.steam-library-header { display:flex; justify-content:space-between; align-items:center; gap:var(--space-md); margin-bottom:var(--space-lg); }
+.steam-library-header h3 { display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-sm); margin:0; font-size:20px; line-height:1.5; }
+.steam-library-header h3 span { color:var(--color-muted); font-size:13px; font-weight:400; }
+.home-flow .steam-library .steam-filter-controls { margin-bottom:var(--space-md); }
+.home-flow .steam-summary-layout {
+  display:grid;
+  grid-template-columns:minmax(200px,.65fr) minmax(0,1.35fr);
+  gap:var(--space-optical-32);
+  align-items:start;
+}
+.home-flow .steam-summary-overview,
+.home-flow .steam-library { min-width:0; }
+.home-flow .steam-library { container-type:inline-size; }
+.home-flow .steam-total { margin:0; }
+.home-flow .steam-updated { margin-top:var(--space-md); }
+.home-flow .steam-filter-controls { width:fit-content; }
+.home-flow .steam-filter-panel { max-width:calc(100cqi - 52px); }
+.home-flow .steam-games { margin:0; }
+.home-flow .steam-games li:first-child { padding-top:0; }
+.home-flow .steam-games li { padding-block:var(--space-sm); }
+.home-flow .steam-games a { min-width:0; }
+.steam-genre-summary h3 {
+  margin:0 0 var(--space-md);
+  font-size:16px;
+  font-weight:600;
+  line-height:1.5;
+}
+.steam-genre-times {
+  display:grid;
+  gap:var(--space-md);
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.steam-genre-times li { display:grid; gap:var(--space-xs); }
+.steam-genre-label {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:var(--space-md);
+  font-size:14px;
+  line-height:1.5;
+}
+.steam-genre-label > span:last-child {
+  flex-shrink:0;
+  color:var(--color-muted);
+  font-variant-numeric:tabular-nums;
+}
+.steam-genre-note {
+  margin:var(--space-lg) 0 0;
+  color:var(--color-muted);
+  font-size:12px;
+  line-height:1.6;
+}
+.home-flow .home-resume { min-width:0; }
+.home-flow .resume-layout {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:var(--space-optical-32);
+}
+.home-flow .resume-summary { display:grid; gap:var(--space-sm); margin:0; }
+.home-flow .resume-summary > div { display:flex; align-items:center; gap:var(--space-lg); }
+.home-flow .resume-summary dt { flex:0 0 44px; color:var(--color-muted); }
+.home-flow .resume-summary dd { margin:0; }
+.home-flow .resume-summary dt,
+.home-flow .resume-summary dd { font-size:15px; line-height:1.7; }
+.home-flow .resume-pending { margin:var(--space-lg) 0 0; color:var(--color-muted); font-size:14px; line-height:1.6; }
+.home-flow .resume-contact h3 { margin:0; font-size:15px; font-weight:500; line-height:1.7; }
+.home-flow .resume-email {
+  display:inline-flex;
+  align-items:center;
+  gap:var(--space-sm);
+  max-width:100%;
+  min-height:44px;
+  font-size:16px;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+.home-flow .resume-email svg { width:20px; height:20px; flex-shrink:0; }
+.home-flow .resume-email:hover { text-decoration:underline; text-underline-offset:4px; }
+@media(max-width:800px) {
+  .home-flow .home-layout { padding-inline:var(--space-lg); }
+}
+@media(max-width:900px) {
+  .steam-experience { --steam-dock-y:136px; --steam-content-top:232px; }
+  .steam-experience-layout { grid-template-columns:minmax(0,1fr); }
+  .steam-genre-experience { grid-row:1; }
+  .steam-game-content { grid-row:2; }
+  .steam-genre-words { max-width:440px; }
+}
+@media(max-width:639px) {
+  .home-flow .home-layout {
+    padding:var(--space-lg) var(--space-md) var(--space-xl);
+    gap:var(--space-optical-48);
+  }
+  .home-intro { padding-top:var(--space-md); }
+  .home-flow .play-history { padding:0; }
+  .steam-experience-stage { padding-inline:var(--space-md); }
+  .steam-flight-icon { width:40px; }
+  .steam-experience-stage::after { background:radial-gradient(ellipse 66% 42% at center,var(--color-paper-3) 35%,transparent 100%); }
+  .steam-experience-footer { inset-inline:var(--space-md); }
+  .steam-experience-footer .steam-library-toggle::before { display:none; }
+  .home-flow .steam-library { padding:var(--space-lg); }
+  .steam-game-groups { grid-template-columns:minmax(0,1fr); }
+  .home-flow .steam-summary-layout,
+  .home-flow .resume-layout { grid-template-columns:minmax(0,1fr); gap:var(--space-lg); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .steam-experience[data-animated="true"],.steam-experience { min-height:100svh; }
+  .steam-experience-stage { position:relative; }
+  .steam-experience .steam-flight-pass { display:none; }
+  .steam-experience .steam-experience-center { top:var(--steam-dock-y); transform:translate(-50%,-50%) scale(.8); }
+  .steam-experience-library { opacity:1; transform:none; }
+  .steam-game-content,.steam-genre-word { transform:none; }
+  .steam-genre-word,.steam-experience-statement { opacity:1; }
+  html:has(.home-flow) { scroll-behavior:auto; }
+}

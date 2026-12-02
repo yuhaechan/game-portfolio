@@ -1,0 +1,667 @@
+[
+  {
+    "id": 1,
+    "name": "Backloggd",
+    "url": "https://backloggd.com/",
+    "image": "01-backloggd.jpg",
+    "kind": "게임 표지 배경",
+    "tags": [
+      "표지·이미지",
+      "여백·분할"
+    ],
+    "take": "작은 게임 표지를 여러 줄로 모으고 앞쪽에 총시간과 게임 수를 배치한다.",
+    "limit": "배경을 너무 어둡게 누르면 어떤 게임인지 잘 보이지 않는다.",
+    "note": "앞서 확인한 3개 중 하나. 첫 화면 구성 참고."
+  },
+  {
+    "id": 2,
+    "name": "GG — 게임 컬렉션",
+    "url": "https://ggapp.io/",
+    "image": "02-gg.jpg",
+    "kind": "정렬된 표지 격자",
+    "tags": [
+      "표지·이미지"
+    ],
+    "take": "게임 표지를 일정한 크기로 맞춰 여러 게임을 한눈에 보여준다.",
+    "limit": "격자만 채우면 일반 게임 목록처럼 보일 수 있어 총시간을 위한 공간이 필요하다.",
+    "note": "홈페이지 아래 게임 목록 구간 캡처. 전체 화면 고정 사례로 분류하지 않음."
+  },
+  {
+    "id": 3,
+    "name": "Apple Arcade",
+    "url": "https://www.apple.com/apple-arcade/",
+    "image": "03-apple-arcade.jpg",
+    "kind": "화면을 채우는 영상",
+    "tags": [
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "영상이나 큰 게임 장면이 한 화면을 채우고 중앙의 짧은 문구에 시선을 모은다.",
+    "limit": "하나의 장면은 강하지만 다양한 게임을 동시에 보여주는 데에는 추가 구성이 필요하다.",
+    "note": "자동 재생 비주얼의 정지 화면. 동작은 원본에서 확인."
+  },
+  {
+    "id": 4,
+    "name": "Xbox Game Pass",
+    "url": "https://www.xbox.com/en-US/xbox-game-pass",
+    "image": "04-xbox-game-pass.jpg",
+    "kind": "여러 크기의 표지 콜라주",
+    "tags": [
+      "표지·이미지",
+      "여백·분할"
+    ],
+    "take": "여러 게임 이미지를 바둑판처럼 섞어 오른쪽에 펼치고, 왼쪽에 총시간을 크게 둔다.",
+    "limit": "크기 차이가 큰 이미지는 특정 게임을 더 중요하게 보이게 할 수 있다.",
+    "note": "현재 목적과 가까운 비교 후보. 판매 버튼·가격·브랜드 색은 채택 대상이 아님."
+  },
+  {
+    "id": 5,
+    "name": "NVIDIA GeForce NOW",
+    "url": "https://www.nvidia.com/ko-kr/geforce-now/",
+    "image": "05-geforce-now.jpg",
+    "kind": "깊이가 있는 이미지 묶음",
+    "tags": [
+      "표지·이미지",
+      "여백·분할"
+    ],
+    "take": "게임 장면을 앞뒤로 겹쳐 총시간 옆에 하나의 큰 이미지 묶음으로 배치한다.",
+    "limit": "기기 사진과 입체 장식까지 가져오면 플레이 경험보다 제품 광고처럼 보일 수 있다.",
+    "note": "지역 이동 후 한국 페이지 캡처. 기기 이미지는 구성 원리만 참고."
+  },
+  {
+    "id": 6,
+    "name": "PlayStation Plus",
+    "url": "https://www.playstation.com/en-us/ps-plus/",
+    "image": "06-playstation-plus.jpg",
+    "kind": "넓은 비주얼과 왼쪽 문구",
+    "tags": [
+      "화면·챕터",
+      "여백·분할"
+    ],
+    "take": "하나의 넓은 장면에 총시간과 짧은 장르 소개를 얹어 독립된 구간을 만든다.",
+    "limit": "한 장면만 쓰면 여러 게임을 경험했다는 인상은 약해질 수 있다.",
+    "note": "슬라이드의 한 장면. 게임 이미지를 교차 배치하는 아이디어와 비교."
+  },
+  {
+    "id": 7,
+    "name": "Netflix",
+    "url": "https://www.netflix.com/kr/",
+    "image": "07-netflix.jpg",
+    "kind": "비스듬한 표지 벽",
+    "tags": [
+      "표지·이미지",
+      "화면·챕터"
+    ],
+    "take": "화면 전체를 표지로 채우고 중앙만 비워 총시간·게임 수·장르를 읽게 한다.",
+    "limit": "중앙 가독성과 표지 식별성을 함께 조절해야 한다. 광고 느낌이 강해질 수도 있다.",
+    "note": "한국 공개 소개 화면. 가입 폼과 판매 문구는 참고 대상이 아님."
+  },
+  {
+    "id": 8,
+    "name": "GameTrack",
+    "url": "https://gametrack.app/",
+    "image": "08-gametrack.jpg",
+    "kind": "여러 이미지를 나란히 펼치기",
+    "tags": [
+      "표지·이미지",
+      "화면·챕터"
+    ],
+    "take": "높이가 조금씩 다른 이미지 묶음을 가로로 펼쳐 경험의 양과 다양성을 보여준다.",
+    "limit": "휴대전화 틀까지 복제하면 게임 플레이 이력이 앱 소개처럼 보인다.",
+    "note": "홈페이지의 앱 화면 소개 구간. 기기 틀보다 이미지의 리듬을 참고."
+  },
+  {
+    "id": 9,
+    "name": "Letterboxd — Year in Review 2025",
+    "url": "https://letterboxd.com/2025/",
+    "image": "09-letterboxd.jpg",
+    "kind": "한 화면에 모인 여러 인물",
+    "tags": [
+      "표지·이미지",
+      "화면·챕터"
+    ],
+    "take": "다양한 작품의 이미지를 한 장의 큰 구성으로 묶어 '경험의 한 장면'을 만든다.",
+    "limit": "직접 콜라주를 제작하는 비용이 들고, 캐릭터 이미지로 총시간이 가려질 수 있다.",
+    "note": "화면 단위 이동을 직접 확인한 사례. 그림 스타일을 그대로 가져오자는 제안은 아님."
+  },
+  {
+    "id": 10,
+    "name": "Steam Replay 2025",
+    "url": "https://store.steampowered.com/replay/76561199383985417/2025",
+    "image": "10-steam-replay.jpg",
+    "kind": "숫자와 게임 이미지의 모자이크",
+    "tags": [
+      "큰 숫자·기록",
+      "표지·이미지"
+    ],
+    "take": "총시간·게임 수와 게임 이미지를 같은 화면에서 읽을 수 있게 묶는다.",
+    "limit": "원본처럼 모든 기록을 펼치면 다시 통계 중심이 된다. 총시간과 게임 수만 선별할 필요가 있다.",
+    "note": "앞서 확인한 공개 사용자 예시. 화면 속 기록은 유해찬의 데이터가 아님."
+  },
+  {
+    "id": 11,
+    "name": "Spotify — 10 Years of Wrapped",
+    "url": "https://ourcasestudy.byspotify.com/wrapped-10year",
+    "image": "11-spotify-wrapped.jpg",
+    "kind": "큰 제목에서 이미지 묶음으로",
+    "tags": [
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "한 구간에 하나의 메시지를 두고, 스크롤하면서 다른 이미지 장면으로 이어간다.",
+    "limit": "연출 구간을 길게 만들면 포트폴리오 검토 흐름이 늘어진다.",
+    "note": "앞서 확인한 3개 중 하나. 일부 영상은 이 브라우저에서 재생되지 않아 전체 동작을 검증하지 않음."
+  },
+  {
+    "id": 12,
+    "name": "Google — Year in Search 2025",
+    "url": "https://trends.withgoogle.com/year-in-search/2025/",
+    "image": "12-google-year-search.jpg",
+    "kind": "넓은 배경과 짧은 제목",
+    "tags": [
+      "화면·챕터",
+      "여백·분할"
+    ],
+    "take": "배경을 한 장면으로 넓게 쓰고 전면에 총시간만 크게 놓아 구간의 시작을 알린다.",
+    "limit": "이미지가 하나뿐이면 게임 경험의 폭을 보여줄 별도 요소가 필요하다.",
+    "note": "공개 시작 화면. 통계·비디오 전체 흐름을 채택하지 않고 장면 크기를 참고."
+  },
+  {
+    "id": 13,
+    "name": "Spotify — Loud & Clear",
+    "url": "https://loudandclear.byspotify.com/takeaways/#the-11b-growth-engine",
+    "image": "13-spotify-loud-clear.jpg",
+    "kind": "수치와 설명의 역할 분리",
+    "tags": [
+      "큰 숫자·기록",
+      "여백·분할"
+    ],
+    "take": "한쪽에는 총시간, 다른 쪽에는 게임 종류와 장르를 배치해 읽는 역할을 나눈다.",
+    "limit": "원본처럼 설명을 길게 넣으면 요약 영역이 보고서처럼 무거워진다.",
+    "note": "원본의 첫 번째 수치 구간 캡처. 화면의 수치는 외부 서비스 자료이며 사용자 기록이 아님."
+  },
+  {
+    "id": 14,
+    "name": "GitHub — Octoverse 2026",
+    "url": "https://octoverse.github.com/",
+    "image": "14-github-octoverse.jpg",
+    "kind": "밝은 분할과 아래 이미지 띠",
+    "tags": [
+      "여백·분할",
+      "화면·챕터"
+    ],
+    "take": "윗부분은 총시간과 짧은 설명으로 분리하고, 아래에 게임 표지를 넓게 잇는다.",
+    "limit": "분할선·정보가 많아지면 현재의 자연스러운 세로 흐름이 딱딱해질 수 있다.",
+    "note": "현재 공개 페이지는 2026판. 예전 Octoverse 디자인으로 설명하지 않음."
+  },
+  {
+    "id": 15,
+    "name": "Stripe — 2024 Annual Letter",
+    "url": "https://stripe.com/annual-updates/2024",
+    "image": "15-stripe-annual.jpg",
+    "kind": "여백이 넓은 좌우 분할",
+    "tags": [
+      "여백·분할"
+    ],
+    "take": "총시간과 게임 이미지를 분리하고 넓은 여백으로 단정한 인상을 만든다.",
+    "limit": "많은 게임을 동시에 보여주는 힘은 콜라주보다 약하다.",
+    "note": "문서 소개 페이지의 배치를 참고. 원본 PDF 내용·브랜드 색은 채택 대상이 아님."
+  },
+  {
+    "id": 16,
+    "name": "Readymag — Websites of the Year 2025",
+    "url": "https://readymag.com/readymag/websites-of-the-year-2025/",
+    "image": "16-readymag-awards.jpg",
+    "kind": "화면을 차지하는 큰 글자",
+    "tags": [
+      "화면·챕터",
+      "큰 숫자·기록"
+    ],
+    "take": "총시간 숫자를 화면의 큰 시각 요소로 쓰고 주변에 장르·게임을 배치한다.",
+    "limit": "원본의 겹침과 작은 보조 글자까지 가져오면 읽기 어려워진다.",
+    "note": "글자의 크기와 화면 점유율을 비교하기 위한 사례. 페이지 전체 디자인 추천은 아님."
+  },
+  {
+    "id": 17,
+    "name": "Apple Music Replay",
+    "url": "https://replay.music.apple.com/",
+    "image": "17-apple-music-replay.jpg",
+    "kind": "중앙 집중과 넓은 빈 공간",
+    "tags": [
+      "큰 숫자·기록",
+      "여백·분할"
+    ],
+    "take": "총시간을 화면 중앙에 크게 두고, 게임 표지와 장르는 주변으로 밀어 명확한 중심을 만든다.",
+    "limit": "비워 두기만 하면 게임 경험의 다양성은 드러나지 않는다.",
+    "note": "한국 공개 시작 화면으로 이동됨. 로그인 이후 개인 기록 화면은 확인하지 않음."
+  },
+  {
+    "id": 18,
+    "name": "Cosmos",
+    "url": "https://www.cosmos.so/",
+    "image": "18-cosmos.jpg",
+    "kind": "중앙을 비운 떠 있는 이미지",
+    "tags": [
+      "표지·이미지",
+      "여백·분할"
+    ],
+    "take": "총시간 주위에 다양한 게임 이미지를 흩어 놓아 숫자와 이미지가 함께 보이게 한다.",
+    "limit": "움직임이나 회전이 과하면 게임을 알아보기 어렵고 시선이 산만해진다.",
+    "note": "현재 공개 첫 화면의 주변 이미지 구성 참고. 검색·쇼핑 흐름은 대상이 아님."
+  },
+  {
+    "id": 19,
+    "name": "Are.na — How it works",
+    "url": "https://www.are.na/",
+    "image": "19-arena.jpg",
+    "kind": "큰 이미지와 짧은 목록",
+    "tags": [
+      "여백·분할",
+      "화면·챕터"
+    ],
+    "take": "큰 게임 이미지 묶음 옆에 경험한 장르를 짧은 목록으로 정리한다.",
+    "limit": "기능 설명 화면의 구조라 그대로 쓰면 게임 플레이 이력이 제품 소개처럼 보일 수 있다.",
+    "note": "홈페이지 아래 시연 구간의 한 장면. 앱 화면이 자동으로 변하는 도중 캡처."
+  },
+  {
+    "id": 20,
+    "name": "SteamGridDB — Latest Grids",
+    "url": "https://www.steamgriddb.com/",
+    "image": "20-steamgriddb.jpg",
+    "kind": "크기가 다른 게임 표지 격자",
+    "tags": [
+      "표지·이미지"
+    ],
+    "take": "다양한 비율의 게임 이미지를 촘촘히 묶어 컬렉션의 양을 보여준다.",
+    "limit": "모든 비율과 메타 정보를 유지하면 복잡해지므로 대표 이미지만 선별해야 한다.",
+    "note": "홈페이지의 Latest Grids 구간. 표지 파일을 배포 자료로 가져오거나 사이트에 게시하지 않음."
+  },
+  {
+    "id": 21,
+    "name": "Sticky Grid Scroll",
+    "url": "https://tympanus.net/Tutorials/StickyGridScroll/",
+    "article": "https://tympanus.net/codrops/2026/03/02/sticky-grid-scroll-building-a-scroll-driven-animated-grid/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2026/02/theo-plawinski-sticky-grid-scroll-01.mp4",
+    "image": "21-middle.jpg",
+    "kind": "이미지 벽이 열리는 한 장면",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "많은 게임 이미지를 보여준 뒤 중앙을 열어 총시간·게임 수·장르를 함께 읽게 한다.",
+    "limit": "고정 구간을 원본처럼 길게 쓰면 포트폴리오 탐색이 느려진다. 짧은 한 구간으로 축소하는 편이 좋다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "큰 이미지로 구간 진입",
+        "image": "21-start.jpg"
+      },
+      {
+        "title": "여러 열의 이미지가 한 화면에 모임",
+        "image": "21-middle.jpg"
+      },
+      {
+        "title": "중앙 여백이 열리며 제목과 설명이 드러남",
+        "image": "21-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Smooth Panel Scroll",
+    "url": "https://tympanus.net/Development/ScrollPanels/",
+    "article": "https://tympanus.net/codrops/2022/10/12/smooth-panel-scroll-effect/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2022/10/ScrollPanels.mp4",
+    "image": "22-middle.jpg",
+    "kind": "큰 제목 → 이미지 열 → 작업 목록",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "큰 플레이 이력 제목에서 다양한 게임 이미지로 넘어간 뒤 요약 정보로 마무리하는 읽는 순서를 참고한다.",
+    "limit": "원본의 긴 작업 목록까지 붙이면 요약이 길어진다. 게임 표지와 짧은 요약까지만 쓰는 것이 적합하다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "큰 이름과 짧은 소개",
+        "image": "22-start.jpg"
+      },
+      {
+        "title": "이미지 열이 화면을 채움",
+        "image": "22-middle.jpg"
+      },
+      {
+        "title": "Selected Work 제목과 목록으로 연결",
+        "image": "22-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Scroll-Based Layout Animations",
+    "url": "https://tympanus.net/Development/ScrollBasedLayoutAnimations/",
+    "article": "https://tympanus.net/codrops/2023/07/20/scroll-based-layout-animations/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2023/07/scrollbased3.mp4",
+    "image": "23-middle.jpg",
+    "kind": "이미지 묶음 → 한 장 확대 → 설명",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "게임 경험의 폭을 먼저 보여주고, 스크롤에 따라 중심 정보를 크게 읽게 하는 전환을 참고한다.",
+    "limit": "한 이미지를 확대하면 대표 게임처럼 강조된다. 모든 게임에 같은 비중을 주려면 중심 이미지를 총시간 영역으로 바꾸는 재설계가 필요하다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "프로젝트 제목과 소개",
+        "image": "23-start.jpg"
+      },
+      {
+        "title": "다섯 이미지가 크기 차이를 두고 등장",
+        "image": "23-middle.jpg"
+      },
+      {
+        "title": "가운데 이미지가 확대되고 설명이 겹쳐 나타남",
+        "image": "23-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Layered Zoom Scroll",
+    "url": "https://tympanus.net/Tutorials/TelescopeZoom/",
+    "article": "https://tympanus.net/codrops/2025/10/29/building-a-layered-zoom-scroll-effect-with-gsap-scrollsmoother-and-scrolltrigger/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2025/10/video1.mp4",
+    "image": "24-middle.jpg",
+    "kind": "주변 이미지 → 중앙 확대 → 전체 화면",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "흩어진 게임 이미지와 중앙 총시간을 하나의 독립된 구간으로 구성하는 시작 장면을 참고한다.",
+    "limit": "최종적으로 한 이미지가 화면 전체를 차지하므로 다양한 게임을 함께 보여주는 목적과는 차이가 있다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "중앙 문구 주변에 작은 이미지 배치",
+        "image": "24-start.jpg"
+      },
+      {
+        "title": "중앙 이미지가 커지고 문구가 양쪽으로 벌어짐",
+        "image": "24-middle.jpg"
+      },
+      {
+        "title": "이미지가 화면 전체를 채움",
+        "image": "24-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "On-Scroll Perspective Grid",
+    "url": "https://tympanus.net/Development/Scroll3DGrid/",
+    "article": "https://tympanus.net/codrops/2023/08/03/on-scroll-perspective-grid-animations/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2023/08/onscroll3dgrid.mp4",
+    "image": "25-middle.jpg",
+    "kind": "평면 목록을 벗어난 원근감 벽",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "게임 이미지가 공간 안에 넓게 펼쳐지는 느낌으로 경험의 양을 보여줄 수 있다.",
+    "limit": "기울기·깊이 이동은 게임 이름과 표지를 알아보기 어렵게 한다. 강한 연출의 비교용이며 가독성 우선안은 아니다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "큰 제목으로 시작",
+        "image": "25-start.jpg"
+      },
+      {
+        "title": "이미지들이 원근감을 두고 들어옴",
+        "image": "25-middle.jpg"
+      },
+      {
+        "title": "기울어진 이미지 벽이 이어짐",
+        "image": "25-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Layout Formation on Scroll",
+    "url": "https://tympanus.net/Development/OnScrollLayoutFormations/",
+    "article": "https://tympanus.net/codrops/?p=80656",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2024/09/onscrolllayoutformation01.mp4",
+    "image": "26-middle.jpg",
+    "kind": "분산된 이미지 → 정렬된 콜라주",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "게임 이미지를 순차적으로 등장시킨 뒤 정돈된 묶음으로 모아 다양성과 정리된 인상을 함께 전달한다.",
+    "limit": "원본은 여러 장면을 매우 길게 잇는 실험이다. 플레이 이력에는 한 장면만 선별하는 편이 좋다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "큰 이름의 시작 화면",
+        "image": "26-start.jpg"
+      },
+      {
+        "title": "서로 다른 높이에서 이미지 등장",
+        "image": "26-middle.jpg"
+      },
+      {
+        "title": "이미지가 모여 중앙 제목 주변의 격자를 형성",
+        "image": "26-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "On-Scroll Column & Row",
+    "url": "https://tympanus.net/Development/OnScrollColumnsRows/index2.html",
+    "article": "https://tympanus.net/codrops/?p=73182",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2023/08/OnScrollColumns.mp4",
+    "image": "27-middle.jpg",
+    "kind": "세 열로 이어지는 이미지 흐름",
+    "tags": [
+      "스크롤 연출",
+      "화면·챕터",
+      "표지·이미지"
+    ],
+    "take": "여러 게임 표지를 세 열로 이어 보여주며 스크롤에 작은 기울기 변화를 주는 방식을 참고한다.",
+    "limit": "움직이는 표지 위에 총시간을 겹치면 산만해질 수 있다. 총시간을 고정할 여백이 별도로 필요하다.",
+    "note": "Codrops 제작자 데모. 시작·중간·마무리는 직접 스크롤해 캡처한 첫 주요 구간이며 사이트 전체의 끝이 아닙니다. 원본 영상은 다른 변형을 포함할 수 있습니다. 데모의 이미지·인물·기록은 사용자 자료가 아닙니다.",
+    "flow": [
+      {
+        "title": "세 열의 이미지 목록 진입",
+        "image": "27-start.jpg"
+      },
+      {
+        "title": "열별 이미지와 기울기가 바뀜",
+        "image": "27-middle.jpg"
+      },
+      {
+        "title": "다음 이미지들이 연속적으로 이어짐",
+        "image": "27-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Au-rel.io · 고정된 틀 안의 등장",
+    "url": "https://au-rel.io/",
+    "article": "https://tympanus.net/codrops/2026/11/09/au-rel-io/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2026/10/au-rel-04b-site-entrance-optimized.mp4",
+    "image": "28-middle.jpg",
+    "kind": "카드 자리는 고정, 안의 이미지가 펼쳐짐",
+    "tags": [
+      "작품·소개 연출",
+      "표지·이미지"
+    ],
+    "take": "기획서·프로젝트의 표지 위치는 유지하고 이미지가 아래에서 드러나도록 응용. 제목과 설명은 읽을 자리에 그대로 둔다. 현재 갤러리와 가장 잘 맞는 추천안.",
+    "limit": "원본의 크기 다른 모자이크·커서 전용 제목은 가져오지 않는다. 모든 작업의 비중과 항상 보이는 제목은 유지한다.",
+    "note": "제작자 원본 영상과 직접 관찰한 화면을 함께 수록했습니다. 캡처는 선택한 일부 구간이며 연출 전체의 시작·끝을 뜻하지 않습니다. 현재 홈페이지에 적용할 방식은 제안입니다. 원본 이미지·문구·색상은 채택 대상이 아닙니다.",
+    "flow": [
+      {
+        "title": "열린 실제 갤러리",
+        "image": "28-start.jpg"
+      },
+      {
+        "title": "스크롤하며 이어지는 작업",
+        "image": "28-middle.jpg"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Staggered Grid · 시차를 둔 카드 등장",
+    "url": "https://tympanus.net/Development/Staggered3DGridAnimations/",
+    "article": "https://tympanus.net/codrops/2024/10/16/staggered-3d-grid-animations-with-scroll-triggered-effects/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2024/10/stagger2.mp4",
+    "image": "29-middle.jpg",
+    "kind": "각 카드가 약간의 시간 차를 두고 등장",
+    "tags": [
+      "작품·소개 연출",
+      "스크롤 연출",
+      "표지·이미지"
+    ],
+    "take": "같은 행의 문서가 한꺼번에 켜지지 않고 짧은 간격으로 이어져, 어느 방향으로 읽을지 자연스럽게 보여준다. 원본 영상 중 평면 예시를 우선 비교.",
+    "limit": "강한 3D 회전·기울기·원통 배열은 문서 표지를 읽기 어렵게 한다. 현재 페이지에는 등장 간격과 짧은 이동만 적용하는 제안이다.",
+    "note": "제작자 원본 영상과 직접 관찰한 화면을 함께 수록했습니다. 캡처는 선택한 일부 구간이며 연출 전체의 시작·끝을 뜻하지 않습니다. 현재 홈페이지에 적용할 방식은 제안입니다. 원본 이미지·문구·색상은 채택 대상이 아닙니다.",
+    "flow": [
+      {
+        "title": "데모 시작 화면",
+        "image": "29-start.jpg"
+      },
+      {
+        "title": "첫 이미지 격자 구간",
+        "image": "29-middle.jpg"
+      },
+      {
+        "title": "더 내려온 격자 구간",
+        "image": "29-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Hover Grid · 문서 속 장면 미리보기",
+    "url": "https://tympanus.net/Development/HoverGrid/",
+    "article": "https://tympanus.net/codrops/2024/03/13/grid-item-reveal-animation-on-hover/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2024/03/hovergrid.mp4",
+    "image": "30-middle.jpg",
+    "kind": "가리킨 작업의 이미지가 여러 장 나타남",
+    "tags": [
+      "작품·소개 연출",
+      "표지·이미지"
+    ],
+    "take": "카드에 마우스를 올리면 표지 안에서 실제 문서의 핵심 2–3장을 짧게 보여주는 방식으로 응용. 문서를 열기 전 내용을 예상하기 좋다.",
+    "limit": "원본처럼 이미지가 카드 밖으로 흩어지면 이웃 문서를 가린다. 카드 안에 한정하고 제목은 고정하는 편을 추천한다. 모바일 호버를 그대로 사용할 수 없다.",
+    "note": "제작자 원본 영상과 직접 관찰한 화면을 함께 수록했습니다. 캡처는 선택한 일부 구간이며 연출 전체의 시작·끝을 뜻하지 않습니다. 현재 홈페이지에 적용할 방식은 제안입니다. 원본 이미지·문구·색상은 채택 대상이 아닙니다.",
+    "flow": [
+      {
+        "title": "미리보기 전 목록",
+        "image": "30-start.jpg"
+      },
+      {
+        "title": "첫 작업 선택 직후",
+        "image": "30-middle.jpg"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Grid to Full Preview · 표지와 큰 화면 연결",
+    "url": "https://tympanus.net/Tutorials/GridToFullPreview/",
+    "article": "https://tympanus.net/codrops/2025/05/27/animated-product-grid-preview-with-gsap-clip-path/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2025/05/codrops-tutorial-grid-to-preview.mp4",
+    "image": "31-end.jpg",
+    "kind": "작은 이미지와 큰 미리보기가 연결됨",
+    "tags": [
+      "작품·소개 연출",
+      "표지·이미지"
+    ],
+    "take": "표지가 넓어지며 상세 문서 화면으로 이어지는 전환을 구상할 때 참고. 원본은 호버 미리보기이며, 현재 포트폴리오에는 클릭 전환으로 응용하는 제안이다.",
+    "limit": "원본 데모는 데스크톱용이고 1000px 이하에서는 안내만 나온다. 모바일과 PDF 준비 중 화면까지 별도로 설계해야 한다.",
+    "note": "제작자 원본 영상과 직접 관찰한 화면을 함께 수록했습니다. 캡처는 선택한 일부 구간이며 연출 전체의 시작·끝을 뜻하지 않습니다. 현재 홈페이지에 적용할 방식은 제안입니다. 원본 이미지·문구·색상은 채택 대상이 아닙니다.",
+    "flow": [
+      {
+        "title": "데스크톱 작품 목록",
+        "image": "31-middle.jpg"
+      },
+      {
+        "title": "큰 이미지 미리보기",
+        "image": "31-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Typography · 소개 제목의 움직임",
+    "url": "https://tympanus.net/Development/OnScrollTypographyAnimations/",
+    "article": "https://tympanus.net/codrops/2023/01/18/on-scroll-typography-animations/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2023/01/OnScrollTypographyAnimations_trim.mp4",
+    "image": "32-middle.jpg",
+    "kind": "제목의 글자·줄이 스크롤에 반응",
+    "tags": [
+      "작품·소개 연출",
+      "스크롤 연출",
+      "화면·챕터"
+    ],
+    "take": "상단 소개 제목이나 기획서 섹션 제목에 한 번만 쓰는 연출을 고르기 좋다. 게임 기획 포트폴리오 문구는 줄 단위로 드러나고 바로 읽을 수 있도록 응용.",
+    "limit": "원본의 뒤틀림·자간 확대를 그대로 사용하면 한글과 긴 문서 제목의 가독성이 떨어진다. 색이나 글꼴 변경을 제안하는 자료는 아니다.",
+    "note": "제작자 원본 영상과 직접 관찰한 화면을 함께 수록했습니다. 캡처는 선택한 일부 구간이며 연출 전체의 시작·끝을 뜻하지 않습니다. 현재 홈페이지에 적용할 방식은 제안입니다. 원본 이미지·문구·색상은 채택 대상이 아닙니다.",
+    "flow": [
+      {
+        "title": "큰 제목으로 시작",
+        "image": "32-start.jpg"
+      },
+      {
+        "title": "글자가 변하는 구간",
+        "image": "32-middle.jpg"
+      },
+      {
+        "title": "다음 문구로 이어짐",
+        "image": "32-end.jpg"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Connected Grid · 정렬을 유지한 스크롤",
+    "url": "https://tympanus.net/Development/ConnectedGrid/",
+    "article": "https://tympanus.net/codrops/2023/08/30/connected-grid-layout-animation/",
+    "video": "https://tympanus.net/codrops/wp-content/uploads/2023/08/ConnectedGrid_2_faster.mp4",
+    "image": "33-middle.jpg",
+    "kind": "행과 열의 연결감을 유지하며 크기·위치 변화",
+    "tags": [
+      "작품·소개 연출",
+      "스크롤 연출",
+      "표지·이미지"
+    ],
+    "take": "기획서에서 프로젝트로 넘어갈 때 섹션 제목과 표지가 이어지는 리듬을 참고. 최종 카드 비율과 읽는 순서는 유지하고 이미지 내부의 작은 변화로 축소해 응용.",
+    "limit": "원본의 큰 여백·크기 차이까지 복사하면 특정 작업이 더 중요해 보인다. 기존 동일 비중의 오픈 갤러리에 동작만 빌리는 안이다.",
+    "note": "제작자 원본 영상과 직접 관찰한 화면을 함께 수록했습니다. 캡처는 선택한 일부 구간이며 연출 전체의 시작·끝을 뜻하지 않습니다. 현재 홈페이지에 적용할 방식은 제안입니다. 원본 이미지·문구·색상은 채택 대상이 아닙니다.",
+    "flow": [
+      {
+        "title": "그리드 시작 구간",
+        "image": "33-start.jpg"
+      },
+      {
+        "title": "스크롤 중 크기·위치 변화",
+        "image": "33-middle.jpg"
+      },
+      {
+        "title": "다음 작업으로 이어짐",
+        "image": "33-end.jpg"
+      }
+    ]
+  }
+]

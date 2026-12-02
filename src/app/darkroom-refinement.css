@@ -19,13 +19,40 @@
   --color-rule:oklch(42% .006 65);
   --color-rule-strong:oklch(59% .006 65);
   --direction-header:var(--color-paper);
+  --shell-header-height:76px;
+  --shell-sidebar-width:clamp(336px,24vw,384px);
+  --shell-header-fill:oklch(11% .004 65);
 }
 :root:has(.portfolio-home[data-look="darkroom"]) {
   scrollbar-color:var(--color-rule-strong) var(--color-paper);
 }
 :root:has(.portfolio-home[data-look="darkroom"]) ::selection { background:var(--color-accent); color:var(--color-accent-ink); }
 :root:has(.portfolio-home[data-look="darkroom"]) .site-brand { font-size:21px; font-weight:650; letter-spacing:-.02em; }
-:root:has(.portfolio-home[data-look="darkroom"]) .site-header-bar { border-bottom-color:var(--color-rule); }
+:root:has(.portfolio-home[data-look="darkroom"]) .site-header-bar {
+  position:relative;
+  z-index:var(--z-raised);
+  border-bottom:0;
+  background:var(--shell-header-fill);
+}
+:root:has(.portfolio-home[data-look="darkroom"]) .site-header-bar::after {
+  content:"";
+  position:absolute;
+  inset:100% 0 auto;
+  height:var(--space-optical-32);
+  background:linear-gradient(to bottom,var(--shell-header-fill),transparent);
+  pointer-events:none;
+}
+.site-header .site-brand,
+.site-header .header-contact {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding-block:0;
+  line-height:1;
+}
+/* Trim font leading on labels so different type sizes share a visible vertical centre. */
+.site-brand-label,
+.header-contact > span { display:block; text-box:trim-both cap alphabetic; }
 .portfolio-home[data-look="darkroom"] .home-collections > section { padding:var(--space-lg); border-color:var(--color-paper-3); }
 [data-look="darkroom"] .home-collections { gap:var(--space-optical-48); }
 .portfolio-home[data-look="darkroom"] .collection-header { padding-bottom:var(--space-md); margin-bottom:var(--space-lg); }
@@ -55,6 +82,7 @@
   [data-look="darkroom"] .project-card:hover .work-title { color:var(--color-ink); }
 }
 @media(max-width:639px) {
+  .site-header { row-gap:0; }
   .portfolio-home[data-look="darkroom"] .home-collections > section { padding:var(--space-md); }
   [data-look="darkroom"] .collection-header .collection-heading { font-size:25px; }
   [data-look="darkroom"] .project-card-copy { padding:var(--space-optical-20); }
@@ -63,3 +91,188 @@
 @media(prefers-reduced-motion:reduce) {
   [data-look="darkroom"] .project-card { transition:none; }
 }
+
+/* The header and history rail form the page shell; document cards stay inside the main region. */
+:root:has(.portfolio-home[data-look="darkroom"]) .site-header {
+  max-width:none;
+  min-height:var(--shell-header-height);
+}
+.portfolio-home[data-look="darkroom"] { padding-bottom:0; }
+[data-look="darkroom"] .home-layout {
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+  gap:0;
+  align-items:stretch;
+  min-height:calc(100svh - var(--shell-header-height));
+  grid-template-columns:minmax(0,1fr);
+}
+[data-look="darkroom"] .home-collections {
+  grid-column:1;
+  width:100%;
+  max-width:1120px;
+  margin-inline:auto;
+  padding:var(--space-xl);
+  align-content:start;
+}
+[data-look="darkroom"] .play-history {
+  grid-column:auto;
+  align-self:stretch;
+  padding:var(--space-xl) var(--space-lg);
+  border:0;
+  border-top:1px solid var(--color-rule);
+  border-radius:0;
+}
+@media(min-width:1200px) {
+  [data-look="darkroom"] .home-layout { grid-template-columns:minmax(0,1fr) var(--shell-sidebar-width); }
+  [data-look="darkroom"] .play-history { grid-column:2; border-top:0; border-left:1px solid var(--color-rule); }
+}
+@media(max-width:1199px) {
+  [data-look="darkroom"] .play-history > * { max-width:672px; margin-inline:auto; }
+  [data-look="darkroom"] .steam-filter-controls { width:100%; }
+}
+@media(max-width:800px) {
+  [data-look="darkroom"] .home-collections { padding:var(--space-lg); }
+}
+@media(max-width:639px) {
+  [data-look="darkroom"] .home-collections { padding:var(--space-lg) var(--space-md); }
+  [data-look="darkroom"] .play-history { padding:var(--space-lg) var(--space-md); }
+}
+
+/* Equal-weight works: open gallery when space allows, divided entries in a narrower main column. */
+[data-look="darkroom"] .home-collections {
+  container:work-gallery / inline-size;
+  gap:var(--space-optical-48);
+}
+.portfolio-home[data-look="darkroom"] .home-collections > section,
+.portfolio-home[data-look="darkroom"] .home-collections > section + section {
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+}
+.portfolio-home[data-look="darkroom"] .collection-header {
+  padding:var(--space-md) 0 0;
+  margin-bottom:var(--space-lg);
+  border-top:1px solid var(--color-rule);
+  border-bottom:0;
+}
+.portfolio-home[data-look="darkroom"] #planning > .collection-header { border-top:0; }
+[data-look="darkroom"] .collection-header .collection-heading {
+  font-size:24px;
+  font-weight:650;
+}
+[data-look="darkroom"] .project-list {
+  grid-template-columns:minmax(0,1fr);
+  gap:var(--space-lg);
+  align-items:stretch;
+}
+[data-look="darkroom"] .project-card {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  max-width:none;
+  border:1px solid var(--color-rule);
+  border-radius:12px;
+  background:var(--color-paper-3);
+  box-shadow:none;
+  transform:none;
+}
+[data-look="darkroom"] .project-card-cover {
+  min-width:0;
+  padding:var(--space-md);
+  aspect-ratio:16 / 9;
+  background:transparent;
+  border:0;
+}
+[data-look="darkroom"] .project-card-copy {
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  justify-content:center;
+  padding:var(--space-lg);
+  border-top:1px solid var(--color-rule);
+}
+[data-look="darkroom"] .project-card-copy h3 {
+  gap:var(--space-xs);
+  font-size:22px;
+  line-height:1.5;
+  text-wrap:wrap;
+}
+[data-look="darkroom"] .project-card-copy .game-title {
+  font-size:15px;
+  line-height:1.5;
+}
+[data-look="darkroom"] .project-card-copy .category {
+  margin-top:var(--space-sm);
+  font-size:14px;
+}
+[data-look="darkroom"] .project-card-copy .card-date { font-size:13px; }
+@container work-gallery (min-width:480px) {
+  [data-look="darkroom"] .project-card {
+    grid-template-columns:minmax(0, .9fr) minmax(0, 1fr);
+    align-items:stretch;
+  }
+  [data-look="darkroom"] .project-card-cover {
+    align-self:center;
+  }
+  [data-look="darkroom"] .project-card-copy {
+    border-top:0;
+    border-left:1px solid var(--color-rule);
+  }
+}
+@container work-gallery (min-width:860px) {
+  [data-look="darkroom"] .project-list {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:var(--space-optical-32);
+  }
+  [data-look="darkroom"] .project-card {
+    grid-template-columns:minmax(0,1fr);
+    align-content:start;
+    border:0;
+    border-radius:0;
+    background:transparent;
+    overflow:visible;
+  }
+  [data-look="darkroom"] .project-card-cover { padding:0; }
+  [data-look="darkroom"] .project-card-copy {
+    padding:var(--space-md) 0 0;
+    border:0;
+  }
+}
+@media(hover:hover) and (pointer:fine) {
+  [data-look="darkroom"] .project-card:hover {
+    border-color:var(--color-accent);
+    background:var(--color-paper-3);
+    box-shadow:none;
+    transform:none;
+  }
+  [data-look="darkroom"] .project-card:hover .work-title { color:var(--color-ink); }
+  [data-look="darkroom"] .project-card:hover .project-thumbnail { opacity:.88; }
+}
+@container work-gallery (min-width:860px) {
+  [data-look="darkroom"] .project-card:hover { background:transparent; }
+}
+
+/* Every collection keeps one gallery composition; only card width and column count adapt. */
+[data-look="darkroom"] .home-collections .project-list {
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));
+  gap:clamp(var(--space-lg),3cqi,var(--space-optical-32));
+}
+[data-look="darkroom"] .home-collections .project-card {
+  grid-template-columns:minmax(0,1fr);
+  align-content:start;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  overflow:visible;
+}
+[data-look="darkroom"] .home-collections .project-card-cover {
+  align-self:start;
+  padding:0;
+}
+[data-look="darkroom"] .home-collections .project-card-copy {
+  padding:var(--space-md) 0 0;
+  border:0;
+}
+[data-look="darkroom"] .home-collections .project-card:hover { background:transparent; }

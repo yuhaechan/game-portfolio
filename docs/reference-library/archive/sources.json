@@ -1,0 +1,246 @@
+[
+  {
+    "id": 34,
+    "article": "https://tympanus.net/codrops/2023/03/01/double-image-hover-effects-with-clip-path-animations/",
+    "links": [
+      {
+        "label": "Demo",
+        "url": "http://tympanus.net/Development/DoubleImageHoverEffects/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/codrops/DoubleImageHoverEffects/"
+      },
+      {
+        "label": "Website",
+        "url": "http://www.codrops.com/"
+      }
+    ],
+    "title": "Double Image Hover Effects with Clip-Path Animations",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2023/03/clippath1.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2023/03/clippath2.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2023/03/clippath3.mp4"
+    ]
+  },
+  {
+    "id": 35,
+    "article": "https://tympanus.net/codrops/2023/09/13/grid-item-hover-effect/",
+    "links": [
+      {
+        "label": "Demo",
+        "url": "http://tympanus.net/Development/GridItemHoverEffect/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/codrops/GridItemHoverEffect/"
+      },
+      {
+        "label": "Website",
+        "url": "http://www.codrops.com/"
+      }
+    ],
+    "title": "Grid Item Hover Effect",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/local-copies/content/48a25237071f45c4ee5927689c877daa.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2023/09/griditemhover.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2023/09/griditemhover02-1.mp4"
+    ]
+  },
+  {
+    "id": 36,
+    "article": "https://tympanus.net/codrops/2024/04/10/image-stack-entrance-animations/",
+    "links": [
+      {
+        "label": "Demo",
+        "url": "https://tympanus.net/Development/EntranceAnimationForImages/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/d3adrabbit/EntranceAnimationForImages"
+      }
+    ],
+    "title": "Image Stack Entrance Animations",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2024/04/entrance01.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2024/04/entrance_02.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2024/04/entrance_03.mp4"
+    ]
+  },
+  {
+    "id": 37,
+    "article": "https://tympanus.net/codrops/2020/06/17/making-stagger-reveal-animations-for-text/",
+    "links": [
+      {
+        "label": "Demo",
+        "url": "http://tympanus.net/Tutorials/TypographyMotion/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/codrops/TypographyMotion/"
+      },
+      {
+        "label": "Website",
+        "url": "http://www.codrops.com/"
+      }
+    ],
+    "title": "Making Stagger Reveal Animations for Text",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2020/06/TypographyMotion_opt.mp4"
+    ]
+  },
+  {
+    "id": 38,
+    "article": "https://tympanus.net/codrops/2025/04/28/animating-in-frames-repeating-image-transition/",
+    "links": [
+      {
+        "label": "Demo",
+        "url": "https://tympanus.net/Development/RepeatingImageTransition"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/codrops/RepeatingImageTransition/"
+      },
+      {
+        "label": "Website",
+        "url": "http://www.codrops.com/"
+      }
+    ],
+    "title": "Animating in Frames: Repeating Image Transition",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2025/04/video_joco.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/04/RepetitionEffect_All_new.mp4"
+    ]
+  },
+  {
+    "id": 39,
+    "article": "https://tympanus.net/codrops/2023/07/20/scroll-based-layout-animations/",
+    "links": [
+      {
+        "label": "Demo",
+        "url": "https://tympanus.net/Development/ScrollBasedLayoutAnimations/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/codrops/ScrollBasedLayoutAnimations/"
+      },
+      {
+        "label": "Website",
+        "url": "http://www.codrops.com/"
+      }
+    ],
+    "title": "Scroll-Based Layout Animations",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2023/07/scrollbased3.mp4"
+    ]
+  },
+  {
+    "id": 40,
+    "article": "https://tympanus.net/codrops/2025/03/05/case-study-stefan-vitasovic-portfolio-2025/",
+    "links": [
+      {
+        "label": "Visit",
+        "url": "https://stefanvitasovic.dev/"
+      },
+      {
+        "label": "Website",
+        "url": "https://stefanvitasovic.dev/"
+      }
+    ],
+    "title": "Case Study: Stefan Vitasović Portfolio — 2025",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/ptf_reel_compressed-8.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops_case.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/intro_compressed.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/nav.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/6.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/7.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/8.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2025/02/4.mp4"
+    ]
+  },
+  {
+    "id": 41,
+    "article": "https://tympanus.net/codrops/2026/05/06/from-shader-uniforms-to-clip-path-wipes-how-gsap-drives-my-portfolio/",
+    "links": [
+      {
+        "label": "Visit",
+        "url": "https://www.thibaultguignand.com/"
+      },
+      {
+        "label": "Website",
+        "url": "https://www.thibaultguignand.com/"
+      }
+    ],
+    "title": "From Shader Uniforms to Clip-Path Wipes: How GSAP Drives My Portfolio",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2026/05/thibault.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2026/05/flowmap-2.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2026/05/next-section.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2026/05/page-transition-1.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2026/05/scramble.mp4"
+    ]
+  },
+  {
+    "id": 42,
+    "article": "https://tympanus.net/codrops/2026/11/04/brandon-yasin-portfolio/",
+    "links": [
+      {
+        "label": "Visit",
+        "url": "https://brandonyasin.com/"
+      },
+      {
+        "label": "Website",
+        "url": "https://brandonyasin.com/"
+      },
+      {
+        "label": "Website",
+        "url": "https://aslangm.com/"
+      }
+    ],
+    "title": "Golden at Sunset, Olive at Night: The Making of Brandon Yasin’s Portfolio",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2026/11/01-Loader-web-trimmed-optimized.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2026/11/02-Navigation-web-optimized.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2026/11/03-clock-optimized.mp4"
+    ]
+  },
+  {
+    "id": 43,
+    "article": "https://tympanus.net/codrops/2024/03/21/case-study-design-embraced-portfolio-2024/",
+    "links": [
+      {
+        "label": "Visit",
+        "url": "https://designembraced.com/"
+      },
+      {
+        "label": "Website",
+        "url": "https://perozzi.studio/"
+      }
+    ],
+    "title": "Case Study: Design Embraced Portfolio – 2024",
+    "videos": [
+      "https://tympanus.net/codrops/wp-content/uploads/2024/03/jReOhURBtneu3_08.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2024/03/Screen-Recording-2024-03-15-at-13.15.51.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2024/03/Screen-Recording-2024-03-15-at-14.58.33.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2024/03/Screen-Recording-2024-03-15-at-18.31.12-1.mp4",
+      "https://tympanus.net/codrops/wp-content/uploads/2024/03/Screen-Recording-2024-03-16-at-01.02.15.mp4"
+    ]
+  },
+  {
+    "id": 44,
+    "article": null,
+    "url": "https://brittanychiang.com/",
+    "title": "Brittany Chiang",
+    "videos": [],
+    "links": []
+  },
+  {
+    "id": 45,
+    "article": null,
+    "url": "https://dennissnellenberg.com/",
+    "title": "Dennis Snellenberg • Freelance Designer & Developer",
+    "videos": [],
+    "links": []
+  }
+]

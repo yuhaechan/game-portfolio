@@ -94,14 +94,15 @@ export function Portfolio({ snapshot, projectId }: { snapshot: PortfolioSnapshot
   }, []);
   const projects = data.projects;
   const active = projects.find(project => project.id === selection);
+  const workAreas = [...new Set(projects.flatMap(project => categoryNames(project.category)))];
   function navigate(event: React.MouseEvent, id?: string) {
     if (!preview) return;
     event.preventDefault(); setSelection(id); window.scrollTo(0, 0);
   }
   return <>
     <a className="skip-link" href="#main">본문으로 이동</a>
-    <header className="site-header-bar"><div className="site-header"><Link className="site-brand" href="/" onClick={event => navigate(event)}>유해찬의 포트폴리오</Link><a className="header-contact" href="mailto:dbgocks99@naver.com"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" /><path d="m4 6 8 7 8-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg><span>dbgocks99@naver.com</span></a></div></header>
-    <main id="main" data-look={active ? undefined : "darkroom"} className={`portfolio-main${active ? ` portfolio-detail${originalPdf(active) ? " portfolio-document" : ""}` : " portfolio-home"}`}>
+    <header className="site-header-bar"><div className="site-header"><Link className="site-brand" href="/" onClick={event => navigate(event)}><span className="site-brand-label">유해찬의 포트폴리오</span></Link>{active ? <a className="header-contact" href="mailto:dbgocks99@naver.com"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" /><path d="m4 6 8 7 8-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg><span>dbgocks99@naver.com</span></a> : <span className="header-role">게임 기획자</span>}</div></header>
+    <main id="main" data-look={active ? undefined : "darkroom"} className={`portfolio-main${active ? ` portfolio-detail${originalPdf(active) ? " portfolio-document" : ""}` : " portfolio-home home-flow"}`}>
       {preview && <p className="preview-banner">로컬 미리보기 · 비공개 프로젝트 포함</p>}
       {active ? <div className="detail-layout">
         <nav className="detail-nav" aria-label="작업 문서 목록">
@@ -151,9 +152,13 @@ export function Portfolio({ snapshot, projectId }: { snapshot: PortfolioSnapshot
           </section>}
         </article>
       </div> : <>
-        <h1 className="home-title">{data.title}</h1>
         <div className="home-layout">
           <div className="home-collections">
+            <header className="home-intro">
+              <h1>{data.title}</h1>
+              {data.introduction && <p className="home-introduction">{data.introduction}</p>}
+              {workAreas.length > 0 && <ul className="home-work-areas" aria-label="작업 분야">{workAreas.map(area => <li key={area}>{area}</li>)}</ul>}
+            </header>
             {homeCollections.map(({ section, anchor, label }) => {
               const entries = projects.filter(project => project.section === section);
               if (!entries.length) return null;
@@ -198,6 +203,22 @@ export function Portfolio({ snapshot, projectId }: { snapshot: PortfolioSnapshot
             {!projects.length && <p className="empty-state">등록된 작업이 없습니다.</p>}
           </div>
           <SteamHistory />
+          <section className="home-resume" id="resume" aria-labelledby="resume-heading">
+            <div className="collection-header"><h2 className="collection-heading" id="resume-heading">이력서</h2></div>
+            <div className="resume-layout">
+              <div>
+                <dl className="resume-summary">
+                  <div><dt>이름</dt><dd>{data.name || "유해찬"}</dd></div>
+                  <div><dt>직무</dt><dd>게임 기획자</dd></div>
+                </dl>
+                <p className="resume-pending">경력·교육 요약 준비 중</p>
+              </div>
+              <div className="resume-contact">
+                <h3>연락처</h3>
+                <a className="resume-email" href="mailto:dbgocks99@naver.com"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" /><path d="m4 6 8 7 8-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg><span>dbgocks99@naver.com</span></a>
+              </div>
+            </div>
+          </section>
         </div>
       </>}
     </main>
