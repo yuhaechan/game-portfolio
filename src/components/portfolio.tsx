@@ -4,6 +4,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import SteamHistory from "./steam-history";
+import ResumeHistory from "./resume-history";
 import { assetUrl, videoAssetPattern, type PortfolioSnapshot, type PortfolioProject } from "@/lib/portfolio";
 
 const PdfViewer = dynamic(() => import("./pdf-viewer"), { ssr: false, loading: () => <p className="preview-banner">문서 뷰어를 불러오는 중…</p> });
@@ -203,21 +204,8 @@ export function Portfolio({ snapshot, projectId }: { snapshot: PortfolioSnapshot
             {!projects.length && <p className="empty-state">등록된 작업이 없습니다.</p>}
           </div>
           <SteamHistory />
-          <section className="home-resume" id="resume" aria-labelledby="resume-heading">
-            <div className="collection-header"><h2 className="collection-heading" id="resume-heading">이력서</h2></div>
-            <div className="resume-layout">
-              <div>
-                <dl className="resume-summary">
-                  <div><dt>이름</dt><dd>{data.name || "유해찬"}</dd></div>
-                  <div><dt>직무</dt><dd>게임 기획자</dd></div>
-                </dl>
-                <p className="resume-pending">경력·교육 요약 준비 중</p>
-              </div>
-              <div className="resume-contact">
-                <h3>연락처</h3>
-                <a className="resume-email" href="mailto:dbgocks99@naver.com"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" /><path d="m4 6 8 7 8-7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg><span>dbgocks99@naver.com</span></a>
-              </div>
-            </div>
+          <section className="home-resume" id="resume" aria-label="경력 및 교육 요약">
+            <ResumeHistory />
           </section>
         </div>
       </>}

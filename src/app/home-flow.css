@@ -235,31 +235,19 @@
   line-height:1.6;
 }
 .home-flow .home-resume { min-width:0; }
-.home-flow .resume-layout {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:var(--space-optical-32);
+.home-flow .resume-history { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--space-optical-32); }
+.home-flow .resume-history-group { min-width:0; }
+.home-flow .resume-history-group h2 { display:flex; align-items:center; min-height:32px; margin:0 0 var(--space-lg); font-size:18px; font-weight:600; line-height:1.5; }
+.home-flow .resume-history-group ul { padding:0; margin:0; list-style:none; }
+.home-flow .resume-history-group li { padding-block:var(--space-lg); border-top:1px solid var(--color-rule); overflow-wrap:anywhere; }
+.home-flow .resume-history-group h3 { margin:0; font-size:16px; font-weight:600; line-height:1.6; word-break:keep-all; }
+.home-flow .resume-history-group p { margin:var(--space-xs) 0 0; font-size:14px; line-height:1.7; }
+.home-flow .resume-history-group .resume-period { margin-top:var(--space-sm); color:var(--color-muted); font-size:12px; font-variant-numeric:tabular-nums; }
+.home-flow .resume-history-group .resume-role { margin-top:var(--space-sm); }
+.home-flow .resume-history-group .resume-detail { color:var(--color-muted); font-size:13px; }
+@media(max-width:900px) {
+  .home-flow .resume-history { grid-template-columns:minmax(0,1fr); }
 }
-.home-flow .resume-summary { display:grid; gap:var(--space-sm); margin:0; }
-.home-flow .resume-summary > div { display:flex; align-items:center; gap:var(--space-lg); }
-.home-flow .resume-summary dt { flex:0 0 44px; color:var(--color-muted); }
-.home-flow .resume-summary dd { margin:0; }
-.home-flow .resume-summary dt,
-.home-flow .resume-summary dd { font-size:15px; line-height:1.7; }
-.home-flow .resume-pending { margin:var(--space-lg) 0 0; color:var(--color-muted); font-size:14px; line-height:1.6; }
-.home-flow .resume-contact h3 { margin:0; font-size:15px; font-weight:500; line-height:1.7; }
-.home-flow .resume-email {
-  display:inline-flex;
-  align-items:center;
-  gap:var(--space-sm);
-  max-width:100%;
-  min-height:44px;
-  font-size:16px;
-  line-height:1.5;
-  overflow-wrap:anywhere;
-}
-.home-flow .resume-email svg { width:20px; height:20px; flex-shrink:0; }
-.home-flow .resume-email:hover { text-decoration:underline; text-underline-offset:4px; }
 @media(max-width:800px) {
   .home-flow .home-layout { padding-inline:var(--space-lg); }
 }
@@ -284,8 +272,7 @@
   .steam-experience-footer .steam-library-toggle::before { display:none; }
   .home-flow .steam-library { padding:var(--space-lg); }
   .steam-game-groups { grid-template-columns:minmax(0,1fr); }
-  .home-flow .steam-summary-layout,
-  .home-flow .resume-layout { grid-template-columns:minmax(0,1fr); gap:var(--space-lg); }
+  .home-flow .steam-summary-layout { grid-template-columns:minmax(0,1fr); gap:var(--space-lg); }
 }
 @media(prefers-reduced-motion:reduce) {
   .steam-experience[data-animated="true"],.steam-experience { min-height:100svh; }
