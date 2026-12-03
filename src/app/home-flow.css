@@ -157,9 +157,9 @@
 .steam-genre-words { display:grid; gap:var(--space-sm); max-width:400px; padding:0; margin:0; list-style:none; }
 .steam-genre-word { display:flex; align-items:center; justify-content:space-between; gap:var(--space-md); font-size:clamp(20px,2vw,28px); font-weight:550; line-height:1.5; }
 .steam-genre-word small { flex-shrink:0; color:var(--color-muted); font-size:12px; font-weight:400; font-variant-numeric:tabular-nums; }
-.steam-experience-statement { margin:var(--space-xl) 0 var(--space-md); font-size:clamp(28px,3vw,40px); line-height:1.35; letter-spacing:-.025em; }
-.steam-experience-statement strong { font-weight:650; }
-.steam-genre-basis { margin:0; color:var(--color-muted); font-size:12px; line-height:1.6; }
+.steam-experience-statement { margin:0 0 var(--space-lg); font-size:clamp(22px,2.2vw,28px); line-height:1.6; letter-spacing:0; word-break:keep-all; text-wrap:balance; }
+.steam-experience-statement strong { font-weight:600; }
+.steam-genre-basis { margin:var(--space-md) 0 0; color:var(--color-muted); font-size:12px; line-height:1.6; }
 .steam-game-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--space-md); }
 .steam-game-group { min-width:0; padding:var(--space-md); border:1px solid var(--color-rule); border-radius:12px; background:var(--color-paper-3); }
 .steam-game-group-header { display:flex; align-items:center; justify-content:space-between; gap:var(--space-sm); margin-bottom:var(--space-sm); }

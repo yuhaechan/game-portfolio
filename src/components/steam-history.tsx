@@ -79,8 +79,8 @@ export default function SteamHistory() {
       <SteamExperience games={games} minutes={total} updatedAt={history.updatedAt} expanded={expanded} onToggle={toggleLibrary}>
       <div className="steam-experience-layout">
       <aside className="steam-genre-experience" aria-label="플레이시간순 장르 경험">
+        <p className="steam-experience-statement"><strong>다양한 장르 플레이 경험</strong></p>
         <ol className="steam-genre-words">{genreSummary.filter(group => group.genre !== "미분류").map(group => <li className="steam-genre-word" key={group.genre}><span>{group.genre}</span><small>{formatHours(group.playtimeMinutes)}시간</small></li>)}</ol>
-        <p className="steam-experience-statement"><strong>다양한 장르<br />플레이 경험</strong></p>
         <p className="steam-genre-basis">플레이시간순 · 대표 장르 기준</p>
       </aside>
       <div className="steam-game-content">

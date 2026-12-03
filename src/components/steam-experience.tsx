@@ -67,7 +67,7 @@ export default function SteamExperience({ games, minutes, updatedAt, expanded, o
       const layout = root.querySelector<HTMLElement>(".steam-experience-layout");
       const verticalDistance = genrePanel && layout ? genrePanel.offsetHeight + (parseFloat(getComputedStyle(layout).rowGap) || 32) : 0;
       root.style.setProperty("--steam-game-shift-y", `${window.innerWidth <= 900 ? -verticalDistance * (1 - split) : 0}px`);
-      if (genrePanel) genrePanel.setAttribute("aria-hidden", String(elapsed < 1800));
+      if (genrePanel) genrePanel.setAttribute("aria-hidden", String(elapsed < 1500));
       genreWords.forEach((word, index) => {
         const amount = smooth((elapsed - 1800 - index * 180) / 260);
         word.style.opacity = String(amount);
@@ -75,7 +75,9 @@ export default function SteamExperience({ games, minutes, updatedAt, expanded, o
         word.setAttribute("aria-hidden", String(amount < .95));
       });
       conclusions.forEach(statement => {
-        const amount = smooth((elapsed - 1800 - genreWords.length * 180) / 350);
+        const isHeading = statement.classList.contains("steam-experience-statement");
+        const start = isHeading ? 1500 : 1800 + genreWords.length * 180;
+        const amount = smooth((elapsed - start) / (isHeading ? 300 : 350));
         statement.style.opacity = String(amount);
         statement.setAttribute("aria-hidden", String(amount < .95));
       });
